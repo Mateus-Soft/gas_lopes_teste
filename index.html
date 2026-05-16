@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gás Lopes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>Gás Lopes</h1>
+     <p>Revendedor autorizado Liquigás</p>
+
+    <nav>
+        <a href="#produtos"></a>
+        <a href="#nossa-historia"></a>
+        <a href="#contato"></a>
+    </nav>
+    </header>
+
+    <section id="hero">
+        <h2>Faça seu pedido de forma simples e rápida</h2>
+        <p>Entregas feitas em Osasco e região, pagamento na entrega ou via PIX.</p>
+
+        <button id="btnBotijao">Escolher Botijão</button>
+
+        <!--<a href="#produtos">Escolher botijão</a>-->
+    </section>
+
+    <section id="botijoes">
+        <h2>Escolha seu botijão</h2>
+
+        <div class="produto">
+            <h3>Botijão P13</h3>
+            <p>É o botijão de cozinha tradicional</p>
+            <p>Preço: R$ 100,00</p>
+            <button class="add-carrinho" data-nome="Botijão P13" data-preco="100">Adicionar ao carrinho</button>
+        </div>
+
+        <div class="produto">
+            <h3>Botijão P45</h3>
+            <p> Indicado para alto consumo, como restaurantes, padarias, lavanderias e condomínios, oferecendo longa duração e maior pressão.</p>
+            <p>Preço: R$ 200,00</p>
+            <button class="add-carrinho" data-nome="Botijão P45" data-preco="200">Adicionar ao carrinho</button>
+        </div>
+    </section>
+
+    <section id="carrinho">
+        <h2>Carrinho</h2>
+
+        <ul id="lista-carrinho">
+
+        </ul>
+
+        <p>Total: P$ <span id="total">0,00</span></p>
+    </section>
+
+    <section id="checkout">
+        <h2>Finalizar Pedido</h2>
+
+        <form id="form-pedido">
+            <label>
+                Nome Completo:
+                <input type="text" name="nome" required>
+            </label>
+
+            <label>
+                Endereço:
+                <input type="text" name="endereco" required>
+            </label>
+
+            <label>
+                Bairro
+                <input type="text" name="bairro" required>
+            </label>
+
+            <label>
+                Telefone (WhatsApp):
+                <input type="tel" name="telefone" required>
+            </label>
+
+            <label>
+                Forma de Pagamento
+                <select name="pagamento" required>
+                    <option value="">Selecione</option>
+                    <option value="dinheiro">Dinheiro</option>
+                    <option value="cartao">Cartão na entrega</option>
+                    <option value="pix">PIX</option>
+                </select>
+            </label>
+
+            <button type="submit">Enviar pedido</button>
+        </form>
+    </section>
+
+
+    <section id="como-funciona">
+        <h2>Como funciona</h2>
+
+        <ol>
+            <li>Você escolhe o botijão desejado</li>
+            <li>Preenche seus dados de entrega</li>
+            <li>Confirmamos o pedido pelo WhatsApp</li>
+            <li>Entregamos o gás no seu endereço</li>
+        </ol>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+
+        <p>WhatsApp: (11) 99999-9999</p>
+        <p>Email: gaslopes@gmail.com</p>
+    </section>
+
+
+<footer>
+    <p>&copy; 2026 Gás Lopes - Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
