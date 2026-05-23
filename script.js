@@ -100,6 +100,4 @@ botoes.forEach(botao  => {
             behavior: "smooth"
         })
     });
-
-
 });    
